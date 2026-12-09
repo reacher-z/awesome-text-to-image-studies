@@ -2138,6 +2138,7 @@ Recent news of this GitHub repo are listed as follows.
 
 <!-- omit in toc -->
 # Datasets
+- ***LongBanana:*** An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis (NeurIPS 2026) [[Paper]](https://arxiv.org/abs/2611.06856) [[Code]](https://github.com/TIGER-AI-Lab/LongBanana) [[Project]](https://www.long-banana.com/)
 - ***Microsoft COCO:*** Common Objects in Context [[Paper]](https://arxiv.org/pdf/1405.0312.pdf) [[Dataset]](https://cocodataset.org/#home)
 - ***Conceptual Captions:*** A Cleaned, Hypernymed, Image Alt-text Dataset For Automatic Image Captioning [[Paper]](https://aclanthology.org/P18-1238.pdf) [[Dataset]](https://ai.google.com/research/ConceptualCaptions/)
 - ***LAION-5B:*** An Open Large-Scale Dataset for Training Next Generation Image-Text Models [[Paper]](https://openreview.net/pdf?id=M3Y74vmsMcY) [[Dataset]](https://laion.ai/)
